@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solomon Keys Properties — Your Dream. Our Priority.</title>
+  <meta name="description" content="Premium dark-luxury real estate marketplace for buying, renting, and investing in verified properties across Nigeria." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Custom Brand Loading Screen -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <div class="brand-logo brand-logo-lg">
+        <svg class="logo-svg" viewBox="0 0 64 48" fill="none" aria-hidden="true">
+          <path d="M6 26L32 6L58 26" stroke="url(#goldGradLoader)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M14 22V41H50V22" stroke="url(#goldGradLoader)" stroke-width="2.6" stroke-linejoin="round"/>
+          <circle cx="32" cy="27" r="4.5" stroke="url(#goldGradLoader)" stroke-width="2.4"/>
+          <path d="M32 31.5V39M32 36H36" stroke="url(#goldGradLoader)" stroke-width="2.4" stroke-linecap="round"/>
+          <defs>
+            <linearGradient id="goldGradLoader" x1="0" y1="0" x2="64" y2="48">
+              <stop offset="0%" stop-color="#f6d365"/>
+              <stop offset="100%" stop-color="#c9962c"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">SOLOMON KEYS</span>
+          <span class="brand-sub">PROPERTIES</span>
+        </div>
+      </div>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand-logo" data-route="home">
+        <svg class="logo-svg" viewBox="0 0 64 48" fill="none" aria-hidden="true">
+          <path d="M6 26L32 6L58 26" stroke="url(#goldGradNav)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M14 22V41H50V22" stroke="url(#goldGradNav)" stroke-width="2.6" stroke-linejoin="round"/>
+          <circle cx="32" cy="27" r="4.5" stroke="url(#goldGradNav)" stroke-width="2.4"/>
+          <path d="M32 31.5V39M32 36H36" stroke="url(#goldGradNav)" stroke-width="2.4" stroke-linecap="round"/>
+          <defs>
+            <linearGradient id="goldGradNav" x1="0" y1="0" x2="64" y2="48">
+              <stop offset="0%" stop-color="#f6d365"/>
+              <stop offset="100%" stop-color="#c9962c"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">SOLOMON KEYS</span>
+          <span class="brand-sub">PROPERTIES</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active" data-route="home"><i data-lucide="home"></i> Home</a>
+        <a href="#buy" class="nav-link" data-route="buy">Buy</a>
+        <a href="#rent" class="nav-link" data-route="rent">Rent</a>
+        <a href="#land" class="nav-link" data-route="land">Land</a>
+        <a href="#commercial" class="nav-link" data-route="commercial">Commercial</a>
+        <a href="#agents" class="nav-link" data-route="agents">Agents</a>
+        <a href="#about" class="nav-link" data-route="about">About Us</a>
+        <a href="#contact" class="nav-link" data-route="contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="compareBtn" title="Compare Properties" aria-label="Compare Properties">
+          <i data-lucide="scale"></i>
+          <span class="badge" id="compareCount">0</span>
+        </button>
+        <button class="icon-btn" id="favNavBtn" title="Saved Properties" aria-label="Saved Properties">
+          <i data-lucide="heart"></i>
+          <span class="badge" id="favCount">0</span>
+        </button>
+        <button class="icon-btn" id="userNavBtn" title="Account / Dashboard" aria-label="Account">
+          <i data-lucide="user"></i>
+        </button>
+        <a href="#list-property" class="btn btn-gold btn-sm hide-sm" data-route="list-property">
+          List Your Property <i data-lucide="arrow-right"></i>
+        </a>
+        <button class="icon-btn mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Demo Notice Banner -->
+  <div class="demo-banner">
+    <div class="container demo-banner-inner">
+      <span><i data-lucide="info"></i> <strong>Demonstration Mode:</strong> Sample listings, prices, and user dashboards are clearly labeled demonstration data for frontend preview.</span>
+      <a href="https://wa.me/2349063875553?text=Hello%20Solomon%20Keys%20Properties%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">
+        WhatsApp Direct: +234 906 387 5553
+      </a>
+    </div>
+  </div>
+
+  <!-- Main Dynamic Route Outlet -->
+  <main id="app" class="app-main"></main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <div class="brand-logo">
+          <svg class="logo-svg" viewBox="0 0 64 48" fill="none" aria-hidden="true">
+            <path d="M6 26L32 6L58 26" stroke="url(#goldGradFoot)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M14 22V41H50V22" stroke="url(#goldGradFoot)" stroke-width="2.6" stroke-linejoin="round"/>
+            <circle cx="32" cy="27" r="4.5" stroke="url(#goldGradFoot)" stroke-width="2.4"/>
+            <path d="M32 31.5V39M32 36H36" stroke="url(#goldGradFoot)" stroke-width="2.4" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="goldGradFoot" x1="0" y1="0" x2="64" y2="48">
+                <stop offset="0%" stop-color="#f6d365"/>
+                <stop offset="100%" stop-color="#c9962c"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <div class="brand-text">
+            <span class="brand-name">SOLOMON KEYS</span>
+            <span class="brand-sub">PROPERTIES</span>
+          </div>
+        </div>
+        <p class="footer-quote">Building Better Communities<br />One Property at a Time.</p>
+      </div>
+
+      <div class="footer-contact-item">
+        <i data-lucide="phone"></i>
+        <div>
+          <a href="tel:+2349063875553">+234 906 387 5553</a>
+          <span>Call or WhatsApp Today</span>
+        </div>
+      </div>
+
+      <div class="footer-contact-item">
+        <i data-lucide="mail"></i>
+        <div>
+          <a href="mailto:info@solomonkeysproperties.com">info@solomonkeysproperties.com</a>
+          <span>Send Us an Email</span>
+        </div>
+      </div>
+
+      <div class="footer-contact-item">
+        <i data-lucide="map-pin"></i>
+        <div>
+          <strong>Enugu &amp; Lagos, Nigeria</strong>
+          <span>Our Locations</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-links-row">
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="#buy" data-route="buy">Houses for Sale</a>
+        <a href="#rent" data-route="rent">Houses for Rent</a>
+        <a href="#land" data-route="land">Land for Sale</a>
+        <a href="#commercial" data-route="commercial">Commercial Properties</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#about" data-route="about">About Us</a>
+        <a href="#agents" data-route="agents">Our Agents</a>
+        <a href="#list-property" data-route="list-property">List Your Property</a>
+        <a href="#contact" data-route="contact">Contact Us</a>
+      </div>
+      <div class="footer-col">
+        <h4>Portals</h4>
+        <a href="#customer-dashboard" data-route="customer-dashboard">Customer Dashboard</a>
+        <a href="#agent-dashboard" data-route="agent-dashboard">Agent Dashboard</a>
+        <a href="#admin-dashboard" data-route="admin-dashboard">Admin Dashboard</a>
+        <a href="#login" data-route="login">Login / Register</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="#privacy" data-route="privacy">Privacy Policy</a>
+        <a href="#terms" data-route="terms">Terms &amp; Conditions</a>
+        <a href="#home" data-route="home">Demo Disclaimer</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="yearNow"></span> Solomon Keys Properties. All rights reserved. Demo dataset displayed.</p>
+      <div class="social-links">
+        <a href="#contact" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+        <a href="#contact" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+        <a href="#contact" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+        <a href="#contact" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a class="whatsapp-float" href="https://wa.me/2349063875553?text=Hello%20Solomon%20Keys%20Properties%2C%20I%20would%20like%20to%20book%20a%20property%20inspection." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i data-lucide="message-circle"></i>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- Global Modal (Video Tour / Compare / Quick Notification) -->
+  <div id="modalBackdrop" class="modal-backdrop hidden">
+    <div class="modal-box" id="modalBox">
+      <button class="modal-close" id="modalClose" aria-label="Close modal"><i data-lucide="x"></i></button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/services.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
